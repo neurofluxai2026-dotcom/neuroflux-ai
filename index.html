@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14">
+<meta name="description" content="NEUROFLUX AI. Discover intelligent tools for creating, researching and automating work.">
+<title>NEUROFLUX AI | The Future Is Intelligent</title>
+<style>
+:root{--bg:#070b14;--panel:#0d1422;--line:rgba(120,175,230,.18);--cyan:#55d7ff;--muted:#9aabc3;--white:#f4f8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#142c50 0%,#070b14 48%);color:var(--white);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;min-height:100vh}
+.wrap{width:min(1120px,92%);margin:auto}a{color:inherit;text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;font-weight:900;font-size:25px;color:#dff8ff;background:linear-gradient(145deg,#1a3c65,#080e1a);border:1px solid #4ab9f3;box-shadow:0 0 25px #2388d455}
+.brand-name{font-size:15px;letter-spacing:.18em;font-weight:800}.tag{font-size:9px;letter-spacing:.2em;color:#8ba8c8;margin-top:4px}
+nav{display:flex;gap:25px;color:#b5c6dc;font-size:13px}nav a:hover{color:var(--cyan)}.pill{border:1px solid #347dbb;color:#aeeaff;padding:9px 14px;border-radius:30px;font-size:11px;letter-spacing:.08em}
+.hero{text-align:center;padding:78px 0 48px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.28em;font-weight:700}
+h1{font-size:clamp(39px,7vw,76px);line-height:1.02;letter-spacing:-.055em;margin:19px 0}.gradient{background:linear-gradient(90deg,#f5fbff,#68dfff 45%,#a88cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:650px;margin:0 auto;color:#aebed2;line-height:1.7;font-size:16px}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:29px}
+button,.btn{border:0;border-radius:12px;padding:13px 19px;font-weight:700;cursor:pointer;font-size:13px}.primary{background:linear-gradient(100deg,#2488ed,#6a6aff);color:white;box-shadow:0 8px 28px #286de044}.secondary{background:#101b2b;border:1px solid var(--line);color:#dceaff}
+.status{display:inline-flex;align-items:center;gap:8px;color:#9bb2ca;font-size:10px;letter-spacing:.12em;margin-top:25px}.dot{width:7px;height:7px;background:#4ce0a2;border-radius:50%;box-shadow:0 0 10px #4ce0a2}
+.command{max-width:850px;margin:0 auto 65px;background:linear-gradient(145deg,#101c2d,#0a111e);border:1px solid #3d82b355;border-radius:22px;padding:22px;box-shadow:0 25px 80px #0008}
+.command-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.command-title{font-size:13px;font-weight:700}.small-label{font-size:10px;color:#7793b4;letter-spacing:.14em}
+textarea{width:100%;resize:vertical;min-height:112px;background:#080f1b;border:1px solid #263b56;border-radius:14px;color:white;padding:16px;font:14px/1.6 system-ui;outline:none}textarea:focus{border-color:#4bc9ff}
+.command-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{background:#14243a;color:#a9c6e6;border:1px solid #29425f;padding:7px 10px;border-radius:30px;font-size:10px;cursor:pointer}.chip.active{background:#123b59;border-color:#4acaff;color:#d8f8ff}
+.notice{display:none;margin-top:15px;padding:12px 14px;border:1px solid #3b6e91;background:#0b2031;border-radius:12px;color:#bfeaff;font-size:12px;line-height:1.5}
+section{padding:42px 0}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:28px;margin:9px 0}.section-head p{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:linear-gradient(150deg,#101a2a,#0b111d);border:1px solid var(--line);border-radius:17px;padding:20px;min-height:180px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#4dbdf477}
+.icon{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;background:#132c48;color:#72dcff;font-size:18px;margin-bottom:17px}.card h3{font-size:15px;margin:0 0 8px}.card p{font-size:12px;line-height:1.6;color:#9eafc4;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:20px;border-left:2px solid #3baeea;background:#0d1624;border-radius:0 13px 13px 0}.num{font-size:10px;color:var(--cyan);letter-spacing:.18em}.step h3{font-size:14px;margin:9px 0}.step p{font-size:12px;color:var(--muted);line-height:1.6;margin:0}
+.about{max-width:760px;margin:auto;text-align:center;color:#aebed2;line-height:1.8;font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:45px;padding:25px 0;color:#7187a2;font-size:10px;letter-spacing:.12em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){nav{display:none}.hero{padding:58px 0 38px}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.command{padding:15px}.command-bottom .primary{width:100%}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.brand-name{font-size:13px}.hero .lead{font-size:14px}}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="#"><div class="mark">N</div><div><div class="brand-name">NEUROFLUX AI</div><div class="tag">THE FUTURE IS INTELLIGENT</div></div></a>
+<nav><a href="#tools">Explore</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="pill" href="#command">ENTER COMMAND CENTRE ↗</a></header>
+<main>
+<section class="hero"><div class="eyebrow">INTELLIGENCE, CONNECTED</div><h1>One command.<br><span class="gradient">More possibilities.</span></h1>
+<p class="lead">Discover AI tools, explore ideas and find smarter ways to create. NEUROFLUX AI is your gateway to the emerging world of artificial intelligence.</p>
+<div class="hero-actions"><a class="btn primary" href="#command">Explore the command centre</a><a class="btn secondary" href="#tools">Discover capabilities</a></div>
+<div class="status"><span class="dot"></span> PROTOTYPE ONLINE <span>•</span> EAST LONDON, SOUTH AFRICA</div></section>
+<section class="command" id="command"><div class="command-top"><div class="command-title">✦ NEUROFLUX COMMAND CENTRE</div><div class="small-label">DEMO INTERFACE · V1.0</div></div>
+<label class="small-label" for="prompt">WHAT WOULD YOU LIKE TO DO?</label><textarea id="prompt" placeholder="Describe an idea, ask a question, plan a project or explore an opportunity..."></textarea>
+<div class="command-bottom"><div class="chips"><button class="chip active" data-mode="Explore">Explore</button><button class="chip" data-mode="Create">Create</button><button class="chip" data-mode="Research">Research</button><button class="chip" data-mode="Automate">Automate</button></div><button class="primary" id="send">Submit request ↗</button></div><div class="notice" id="notice" role="status"></div></section>
+<section id="tools"><div class="section-head"><div class="eyebrow">THE TOOLKIT</div><h2>Four ways to move ideas forward</h2><p>A first look at the capabilities planned for the platform.</p></div>
+<div class="grid"><article class="card"><div class="icon">⌕</div><h3>Explore</h3><p>Discover AI concepts, useful tools and new possibilities in the digital world.</p></article>
+<article class="card"><div class="icon">✧</div><h3>Create</h3><p>Develop content, brainstorm concepts and turn rough ideas into clear plans.</p></article>
+<article class="card"><div class="icon">◎</div><h3>Research</h3><p>Investigate topics, compare information and learn to assess reliable sources.</p></article>
+<article class="card"><div class="icon">⌘</div><h3>Automate</h3><p>Map repeatable tasks and discover where connected tools could save time.</p></article></div></section>
+<section id="how"><div class="section-head"><div class="eyebrow">THE APPROACH</div><h2>From question to possibility</h2><p>Our intended workflow as the platform develops.</p></div>
+<div class="steps"><div class="step"><div class="num">01 / DESCRIBE</div><h3>Bring your idea</h3><p>Tell the platform what you want to understand, make or improve.</p></div>
+<div class="step"><div class="num">02 / COORDINATE</div><h3>Choose the right tools</h3><p>As integrations are added, requests can be routed to suitable AI services.</p></div>
+<div class="step"><div class="num">03 / BUILD</div><h3>Turn insight into action</h3><p>Use the results to make, learn, plan and work more intelligently.</p></div></div></section>
+<section id="about"><div class="section-head"><div class="eyebrow">OUR MISSION</div><h2>CREATE • AUTOMATE • EARN</h2></div>
+<p class="about">NEUROFLUX AI is an independent digital innovation project exploring artificial intelligence, creative technology and automation. We aim to make emerging tools easier to understand and more practical to use, while building towards a connected multi-AI experience.</p></section>
+
+<section id="contact">
+  <div class="section-head"><div class="eyebrow">GET IN TOUCH</div><h2>Connect with NEUROFLUX AI</h2>
+  <p>Questions, ideas or collaboration enquiries? Reach out.</p></div>
+  <p class="about"><a class="btn primary" href="mailto:neurofluxai2026@gmail.com">✉ neurofluxai2026@gmail.com</a></p>
+</section>
+</main><footer><span>© <span id="year"></span> NEUROFLUX AI</span><span>THE FUTURE IS INTELLIGENT</span><span>CONTACT · neurofluxai2026@gmail.com</span></footer>
+</div><script>
+const chips=[...document.querySelectorAll('.chip')];let mode='Explore';
+chips.forEach(chip=>chip.addEventListener('click',()=>{chips.forEach(c=>c.classList.remove('active'));chip.classList.add('active');mode=chip.dataset.mode;}));
+document.getElementById('send').addEventListener('click',()=>{const value=document.getElementById('prompt').value.trim();const notice=document.getElementById('notice');notice.style.display='block';notice.textContent=value?`Your ${mode.toLowerCase()} request has been captured in this prototype. Live AI connections are not enabled yet. This is the next development stage for NEUROFLUX AI.`:'Enter an idea or question first. The command centre is currently a demonstration interface; live AI connections will be added in a later stage.';});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script></body></html>
